@@ -17,7 +17,7 @@ The lab consists of three virtual machines:
 | Windows 11 | Monitored endpoint | 192.168.56.102 |
 | Ubuntu Server | Wazuh SIEM server | 192.168.56.101 |
 
-![Home SOC Lab Architecture](Home%20SOC%20Lab%20Architecture.png)
+![Home SOC Lab Architecture](Diagrams/Home%20SOC%20Lab%20Architecture.png)
 
 ### Network Configuration
 
